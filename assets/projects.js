@@ -70,6 +70,23 @@ window.PORTFOLIO_PROJECTS = [
       "Digital advertising, content and social media marketing services.",
       "An agency-focused online presence for prospective customers."
     ]
+  },
+  {
+    name: "HOMZGO",
+    domain: "digitalbergellp.com/homzgo/",
+    url: "https://digitalbergellp.com/homzgo/",
+    category: "HOME SERVICES & BOOKING PLATFORM",
+    accent: "#90d7b9",
+    image: "assets/homzgo-cover.png",
+    imageAlt: "Illustrative home-service workspace with cleaning supplies and a smartphone",
+    description: "A Patna-focused home-services web platform bringing cleaning, domestic assistance, repairs and maintenance into an accessible booking experience.",
+    tags: ["Service marketplace", "Booking experience", "Web app"],
+    highlights: [
+      "Home-service catalogue covering cleaning, maid services, cooking and repairs.",
+      "Service discovery and location-based coverage for Patna neighbourhoods.",
+      "Customer-facing service booking and web-app journeys.",
+      "Customer and staff account access pathways."
+    ]
   }
 ];
 

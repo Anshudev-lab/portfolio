@@ -26,7 +26,7 @@ CUSTOMISE
 - To add a project image, save the original/authorized photo or screenshot to
   assets/ and set image: "assets/your-file.webp" in the project object.
   Set imageAlt to a concise description. Project cards are generated from
-  PORTFOLIO_PROJECTS; the four featured projects show illustrative generated photos,
+  PORTFOLIO_PROJECTS; the five featured projects show illustrative generated photos,
   not actual screenshots. The project highlights describe the platforms,
   rather than claiming unverified personal authorship or performance metrics.
 
@@ -51,3 +51,5 @@ labelled demo concepts, not third-party or commissioned client work. The demos/
 directory contains their standalone HTML pages. The shop has no actual checkout;
 the dashboard uses simulated values. The separate single-file portfolio preview
 embeds both project imagery and these concept websites for offline viewing.
+
+HOMZGO has been added using the exact public project link supplied by the portfolio owner. Its description follows the visible home-services and booking site; no personal performance metrics are asserted.
